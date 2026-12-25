@@ -24,7 +24,7 @@ const tonConnectUi = {
 }
 
 // Манифест всегда с боевого адреса: кошельки не могут прочитать его с localhost
-const MANIFEST_URL = 'https://diz-fluor.github.io/kopitron/tonconnect-manifest.json'
+const MANIFEST_URL = 'https://dmitrylu4.github.io/kopitron/tonconnect-manifest.json'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
